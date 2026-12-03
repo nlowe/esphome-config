@@ -552,4 +552,4 @@ text_sensor:
         - 5 -> Power and Ready flash
         - 6 -> Power and Ready alternate
         - 7 -> Power and Ready salt error
-
+        - 8 -> Salt System Reminder

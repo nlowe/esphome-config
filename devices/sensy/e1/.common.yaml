@@ -1,4 +1,5 @@
 # https://github.com/sensy-one/E1/releases/latest
+# Does not currently compile on 2026.12.1: https://github.com/sensy-one/E1/issues/7
 packages:
   e1: "github://sensy-one/E1/assets/source/main.yaml@v1.2.7"
 

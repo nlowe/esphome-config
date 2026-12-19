@@ -1,4 +1,4 @@
-ESPHOME_VERSION ?= 2026.11.3
+ESPHOME_VERSION ?= 2026.12.1
 
 device_name_for = $(subst /,__,$(device:devices/%=%))
 

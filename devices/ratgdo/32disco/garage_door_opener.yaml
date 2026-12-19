@@ -2,7 +2,10 @@
 
 packages:
   # https://github.com/ratgdo/esphome-ratgdo/releases/latest
-  ratgdo.esphome: github://ratgdo/esphome-ratgdo/v32disco.yaml@v1691
+  # Note: The firmware pulls in a `base.yaml` file from `main` which currently has breaking changes, so we can't pin
+  # this to a tag. For now, pin this to the earliest working commit.
+  # TODO: Move back to a tag when upstream fixes this. See https://github.com/ratgdo/esphome-ratgdo/issues/803
+  ratgdo.esphome: github://ratgdo/esphome-ratgdo/v32disco.yaml@ff1be7c81fa806d6bf78ca71ff5deab88390feb8
 
   alloy: !include /data/configs/packages/alloy.yaml
   ota: !include

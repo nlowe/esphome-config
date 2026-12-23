@@ -1,7 +1,9 @@
 # https://github.com/sensy-one/E1/releases/latest
 # Does not currently compile on 2026.12.1: https://github.com/sensy-one/E1/issues/7
+# TODO: Move back to an upstream release once https://github.com/sensy-one/E1/pull/8 merges and is in a release
 packages:
-  e1: "github://sensy-one/E1/assets/source/main.yaml@v1.2.7"
+  # e1: "github://sensy-one/E1/assets/source/main.yaml@v1.2.7"
+  e1: "github://nlowe/sensy-one-E1/assets/source/main.yaml@dev/GH-7-fix-esphome-2026.12-compatibility"
 
   alloy: !include /data/configs/packages/alloy.yaml
   ble_proxy: !include /data/configs/packages/ble_proxy.yaml
@@ -14,8 +16,10 @@ packages:
 external_components:
   - source:
       type: git
-      url: https://github.com/sensy-one/E1.git
-      ref: "v1.2.7"
+      # url: https://github.com/sensy-one/E1.git
+      # ref: "v1.2.7"
+      url: https://github.com/nlowe/sensy-one-E1.git
+      ref: "dev/GH-7-fix-esphome-2026.12-compatibility"
       path: assets/source/components
     components: ['e1']
 
